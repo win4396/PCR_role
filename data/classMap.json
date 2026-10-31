@@ -5249,6 +5249,48 @@
         "hasRarity6": false,
         "hasSpecialBase": true
     },
+    "140901": {
+        "chinese_name": "阿格莱雅",
+        "name": "アグライア",
+        "real_name": "あぐらいあ",
+        "exclusive": 1,
+        "type": 0,
+        "ex_type": 0,
+        "place": 3,
+        "position": 780,
+        "mage": 2,
+        "elemental": 4,
+        "hasRarity6": false,
+        "hasSpecialBase": true
+    },
+    "141001": {
+        "chinese_name": "黄金船",
+        "name": "ゴールドシップ",
+        "real_name": "ごーるどしっぷ",
+        "exclusive": 1,
+        "type": 0,
+        "ex_type": 0,
+        "place": 2,
+        "position": 368,
+        "mage": 1,
+        "elemental": 2,
+        "hasRarity6": false,
+        "hasSpecialBase": true
+    },
+    "141101": {
+        "chinese_name": "杏目",
+        "name": "アーモンドアイ",
+        "real_name": "あーもんどあい",
+        "exclusive": 1,
+        "type": 0,
+        "ex_type": 0,
+        "place": 1,
+        "position": 261,
+        "mage": 1,
+        "elemental": 4,
+        "hasRarity6": false,
+        "hasSpecialBase": true
+    },
     "141401": {
         "chinese_name": "静流（新年）",
         "name": "シズル（ニューイヤー）",
