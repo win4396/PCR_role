@@ -5291,6 +5291,20 @@
         "hasRarity6": false,
         "hasSpecialBase": true
     },
+    "141201": {
+        "chinese_name": "旺紫丁",
+        "name": "ラッキーライラック",
+        "real_name": "らっきーらいらっく",
+        "exclusive": 1,
+        "type": 0,
+        "ex_type": 0,
+        "place": 3,
+        "position": 737,
+        "mage": 2,
+        "elemental": 1,
+        "hasRarity6": false,
+        "hasSpecialBase": true
+    },
     "141401": {
         "chinese_name": "静流（新年）",
         "name": "シズル（ニューイヤー）",
