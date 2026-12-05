@@ -5361,6 +5361,20 @@
         "hasRarity6": false,
         "hasSpecialBase": false
     },
+    "141901": {
+        "chinese_name": "库露露（圣诞节）",
+        "name": "クルル（クリスマス）",
+        "real_name": "くるる",
+        "exclusive": 1,
+        "type": 0,
+        "ex_type": 7,
+        "place": 2,
+        "position": 420,
+        "mage": 2,
+        "elemental": 3,
+        "hasRarity6": false,
+        "hasSpecialBase": true
+    },
     "143001": {
         "chinese_name": "露易斯玛丽",
         "name": "ルイズマリー",
