@@ -9,6 +9,7 @@
         "place": 1,
         "position": 200,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -23,6 +24,7 @@
         "place": 3,
         "position": 800,
         "mage": 2,
+        "job": 6,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -37,6 +39,7 @@
         "place": 1,
         "position": 250,
         "mage": 1,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -51,6 +54,7 @@
         "place": 1,
         "position": 205,
         "mage": 1,
+        "job": 8,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -65,6 +69,7 @@
         "place": 1,
         "position": 185,
         "mage": 1,
+        "job": 7,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -79,6 +84,7 @@
         "place": 2,
         "position": 570,
         "mage": 2,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -93,6 +99,7 @@
         "place": 1,
         "position": 125,
         "mage": 1,
+        "job": 7,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -107,6 +114,7 @@
         "place": 3,
         "position": 805,
         "mage": 2,
+        "job": 8,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -121,6 +129,7 @@
         "place": 2,
         "position": 440,
         "mage": 2,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -135,6 +144,7 @@
         "place": 3,
         "position": 795,
         "mage": 2,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -149,6 +159,7 @@
         "place": 3,
         "position": 700,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -163,6 +174,7 @@
         "place": 3,
         "position": 755,
         "mage": 2,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -177,6 +189,7 @@
         "place": 3,
         "position": 740,
         "mage": 2,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -191,6 +204,7 @@
         "place": 3,
         "position": 730,
         "mage": 2,
+        "job": 4,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -205,6 +219,7 @@
         "place": 3,
         "position": 735,
         "mage": 2,
+        "job": 6,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -219,6 +234,7 @@
         "place": 3,
         "position": 705,
         "mage": 1,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -233,6 +249,7 @@
         "place": 1,
         "position": 145,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -247,6 +264,7 @@
         "place": 3,
         "position": 715,
         "mage": 2,
+        "job": 8,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -261,6 +279,7 @@
         "place": 2,
         "position": 360,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -275,6 +294,7 @@
         "place": 1,
         "position": 197,
         "mage": 1,
+        "job": 7,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -289,6 +309,7 @@
         "place": 2,
         "position": 575,
         "mage": 2,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -303,6 +324,7 @@
         "place": 1,
         "position": 210,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -317,6 +339,7 @@
         "place": 3,
         "position": 720,
         "mage": 2,
+        "job": 4,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -331,6 +354,7 @@
         "place": 2,
         "position": 550,
         "mage": 1,
+        "job": 6,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -345,6 +369,7 @@
         "place": 1,
         "position": 230,
         "mage": 1,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -359,6 +384,7 @@
         "place": 2,
         "position": 430,
         "mage": 1,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -373,6 +399,7 @@
         "place": 1,
         "position": 160,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -387,6 +414,7 @@
         "place": 2,
         "position": 415,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -401,6 +429,7 @@
         "place": 2,
         "position": 365,
         "mage": 1,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -415,6 +444,7 @@
         "place": 1,
         "position": 180,
         "mage": 1,
+        "job": 7,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -429,6 +459,7 @@
         "place": 2,
         "position": 395,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -443,6 +474,7 @@
         "place": 2,
         "position": 405,
         "mage": 1,
+        "job": 6,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -457,6 +489,7 @@
         "place": 3,
         "position": 810,
         "mage": 2,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -471,6 +504,7 @@
         "place": 1,
         "position": 220,
         "mage": 1,
+        "job": 5,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -485,6 +519,7 @@
         "place": 3,
         "position": 710,
         "mage": 1,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -499,6 +534,7 @@
         "place": 3,
         "position": 785,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -513,6 +549,7 @@
         "place": 3,
         "position": 790,
         "mage": 2,
+        "job": 6,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -527,6 +564,7 @@
         "place": 1,
         "position": 165,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -541,6 +579,7 @@
         "place": 2,
         "position": 425,
         "mage": 2,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -555,6 +594,7 @@
         "place": 1,
         "position": 130,
         "mage": 1,
+        "job": 7,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -569,6 +609,7 @@
         "place": 1,
         "position": 215,
         "mage": 1,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -583,6 +624,7 @@
         "place": 1,
         "position": 135,
         "mage": 1,
+        "job": 7,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -597,6 +639,7 @@
         "place": 2,
         "position": 420,
         "mage": 1,
+        "job": 8,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -611,6 +654,7 @@
         "place": 1,
         "position": 285,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -625,6 +669,7 @@
         "place": 3,
         "position": 760,
         "mage": 2,
+        "job": 8,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -639,6 +684,7 @@
         "place": 2,
         "position": 565,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -653,6 +699,7 @@
         "place": 1,
         "position": 105,
         "mage": 1,
+        "job": 7,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -667,6 +714,7 @@
         "place": 2,
         "position": 410,
         "mage": 1,
+        "job": 5,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -681,6 +729,7 @@
         "place": 1,
         "position": 195,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -695,6 +744,7 @@
         "place": 2,
         "position": 510,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -709,6 +759,7 @@
         "place": 1,
         "position": 158,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -723,6 +774,7 @@
         "place": 1,
         "position": 245,
         "mage": 1,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -737,6 +789,7 @@
         "place": 1,
         "position": 155,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -751,6 +804,7 @@
         "place": 2,
         "position": 500,
         "mage": 1,
+        "job": 6,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -765,6 +819,7 @@
         "place": 3,
         "position": 750,
         "mage": 2,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -779,6 +834,7 @@
         "place": 1,
         "position": 162,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -793,6 +849,7 @@
         "place": 3,
         "position": 625,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -807,6 +864,7 @@
         "place": 2,
         "position": 368,
         "mage": 1,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -821,6 +879,7 @@
         "place": 1,
         "position": 168,
         "mage": 1,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -835,6 +894,7 @@
         "place": 1,
         "position": 197,
         "mage": 1,
+        "job": 8,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -849,6 +909,7 @@
         "place": 3,
         "position": 727,
         "mage": 2,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -863,6 +924,7 @@
         "place": 2,
         "position": 560,
         "mage": 1,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -877,6 +939,7 @@
         "place": 3,
         "position": 660,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -891,6 +954,7 @@
         "place": 3,
         "position": 660,
         "mage": 2,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -905,6 +969,7 @@
         "place": 1,
         "position": 290,
         "mage": 1,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -919,6 +984,7 @@
         "place": 1,
         "position": 235,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -933,6 +999,7 @@
         "place": 2,
         "position": 535,
         "mage": 1,
+        "job": 6,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -947,6 +1014,7 @@
         "place": 3,
         "position": 775,
         "mage": 2,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -961,6 +1029,7 @@
         "place": 3,
         "position": 780,
         "mage": 2,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -975,6 +1044,7 @@
         "place": 1,
         "position": 225,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -989,6 +1059,7 @@
         "place": 2,
         "position": 495,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1003,6 +1074,7 @@
         "place": 2,
         "position": 440,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1017,6 +1089,7 @@
         "place": 2,
         "position": 590,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1031,6 +1104,7 @@
         "place": 3,
         "position": 815,
         "mage": 2,
+        "job": 3,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1045,6 +1119,7 @@
         "place": 3,
         "position": 770,
         "mage": 2,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1059,6 +1134,7 @@
         "place": 1,
         "position": 295,
         "mage": 1,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1073,6 +1149,7 @@
         "place": 1,
         "position": 190,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1087,6 +1164,7 @@
         "place": 1,
         "position": 170,
         "mage": 1,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -1101,6 +1179,7 @@
         "place": 3,
         "position": 745,
         "mage": 2,
+        "job": 6,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -1115,6 +1194,7 @@
         "place": 1,
         "position": 153,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -1129,6 +1209,7 @@
         "place": 1,
         "position": 187,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1143,6 +1224,7 @@
         "place": 2,
         "position": 385,
         "mage": 1,
+        "job": 6,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1157,6 +1239,7 @@
         "place": 3,
         "position": 630,
         "mage": 2,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1171,6 +1254,7 @@
         "place": 3,
         "position": 640,
         "mage": 2,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1185,6 +1269,7 @@
         "place": 2,
         "position": 525,
         "mage": 2,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1199,6 +1284,7 @@
         "place": 1,
         "position": 140,
         "mage": 2,
+        "job": 7,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1213,6 +1299,7 @@
         "place": 1,
         "position": 175,
         "mage": 1,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1227,6 +1314,7 @@
         "place": 2,
         "position": 540,
         "mage": 1,
+        "job": 8,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -1241,6 +1329,7 @@
         "place": 2,
         "position": 545,
         "mage": 2,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -1255,6 +1344,7 @@
         "place": 3,
         "position": 725,
         "mage": 2,
+        "job": 6,
         "elemental": 1,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -1269,6 +1359,7 @@
         "place": 3,
         "position": 705,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1283,6 +1374,7 @@
         "place": 3,
         "position": 715,
         "mage": 2,
+        "job": 6,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1297,6 +1389,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1311,6 +1404,7 @@
         "place": 2,
         "position": 585,
         "mage": 1,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1325,6 +1419,7 @@
         "place": 1,
         "position": 180,
         "mage": 1,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1339,6 +1434,7 @@
         "place": 2,
         "position": 425,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1353,6 +1449,7 @@
         "place": 3,
         "position": 792,
         "mage": 2,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1367,6 +1464,7 @@
         "place": 3,
         "position": 680,
         "mage": 1,
+        "job": 4,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1381,6 +1479,7 @@
         "place": 1,
         "position": 185,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1395,6 +1494,7 @@
         "place": 1,
         "position": 222,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1409,6 +1509,7 @@
         "place": 3,
         "position": 807,
         "mage": 2,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1423,6 +1524,7 @@
         "place": 3,
         "position": 820,
         "mage": 2,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1437,6 +1539,7 @@
         "place": 1,
         "position": 212,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1451,6 +1554,7 @@
         "place": 2,
         "position": 365,
         "mage": 1,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1465,6 +1569,7 @@
         "place": 3,
         "position": 765,
         "mage": 2,
+        "job": 5,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1479,6 +1584,7 @@
         "place": 1,
         "position": 265,
         "mage": 1,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1493,6 +1599,7 @@
         "place": 2,
         "position": 418,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1507,6 +1614,7 @@
         "place": 1,
         "position": 255,
         "mage": 2,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1521,6 +1629,7 @@
         "place": 1,
         "position": 248,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1535,6 +1644,7 @@
         "place": 1,
         "position": 159,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1549,6 +1659,7 @@
         "place": 3,
         "position": 690,
         "mage": 2,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1563,6 +1674,7 @@
         "place": 3,
         "position": 722,
         "mage": 2,
+        "job": 6,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1577,6 +1689,7 @@
         "place": 3,
         "position": 730,
         "mage": 2,
+        "job": 8,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1591,6 +1704,7 @@
         "place": 3,
         "position": 712,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1605,6 +1719,7 @@
         "place": 2,
         "position": 453,
         "mage": 1,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1619,6 +1734,7 @@
         "place": 1,
         "position": 153,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1633,6 +1749,7 @@
         "place": 3,
         "position": 695,
         "mage": 2,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1647,6 +1764,7 @@
         "place": 2,
         "position": 422,
         "mage": 1,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1661,6 +1779,7 @@
         "place": 2,
         "position": 390,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1675,6 +1794,7 @@
         "place": 3,
         "position": 730,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1689,6 +1809,7 @@
         "place": 2,
         "position": 508,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1703,6 +1824,7 @@
         "place": 1,
         "position": 192,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1717,6 +1839,7 @@
         "place": 1,
         "position": 256,
         "mage": 2,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1731,6 +1854,7 @@
         "place": 2,
         "position": 468,
         "mage": 2,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1745,6 +1869,7 @@
         "place": 2,
         "position": 567,
         "mage": 2,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1759,6 +1884,7 @@
         "place": 3,
         "position": 697,
         "mage": 2,
+        "job": 6,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1773,6 +1899,7 @@
         "place": 1,
         "position": 182,
         "mage": 1,
+        "job": 8,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1787,6 +1914,7 @@
         "place": 2,
         "position": 530,
         "mage": 2,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1801,6 +1929,7 @@
         "place": 2,
         "position": 531,
         "mage": 2,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1815,6 +1944,7 @@
         "place": 1,
         "position": 152,
         "mage": 1,
+        "job": 7,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1829,6 +1959,7 @@
         "place": 2,
         "position": 375,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1843,6 +1974,7 @@
         "place": 1,
         "position": 186,
         "mage": 1,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1857,6 +1989,7 @@
         "place": 2,
         "position": 528,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1871,6 +2004,7 @@
         "place": 2,
         "position": 402,
         "mage": 1,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1885,6 +2019,7 @@
         "place": 1,
         "position": 189,
         "mage": 1,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1899,6 +2034,7 @@
         "place": 1,
         "position": 150,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1913,6 +2049,7 @@
         "place": 2,
         "position": 408,
         "mage": 1,
+        "job": 4,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1927,9 +2064,25 @@
         "place": 1,
         "position": 138,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
+    },
+    "114801": {
+        "chinese_name": "菈比莉斯塔（新年）",
+        "name": "ラビリスタ（ニューイヤー）",
+        "real_name": "らびりすた",
+        "exclusive": 1,
+        "type": 0,
+        "ex_type": 4,
+        "place": 3,
+        "position": 672,
+        "mage": 2,
+        "job": 2,
+        "elemental": 1,
+        "hasRarity6": false,
+        "hasSpecialBase": true
     },
     "115001": {
         "chinese_name": "似似花（新年）",
@@ -1941,6 +2094,7 @@
         "place": 2,
         "position": 562,
         "mage": 2,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1955,6 +2109,7 @@
         "place": 2,
         "position": 533,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1969,6 +2124,7 @@
         "place": 2,
         "position": 578,
         "mage": 2,
+        "job": 6,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1983,6 +2139,7 @@
         "place": 3,
         "position": 738,
         "mage": 2,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -1997,6 +2154,7 @@
         "place": 1,
         "position": 173,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2011,6 +2169,7 @@
         "place": 1,
         "position": 166,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2025,6 +2184,7 @@
         "place": 3,
         "position": 645,
         "mage": 2,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2039,6 +2199,7 @@
         "place": 1,
         "position": 184,
         "mage": 1,
+        "job": 4,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2053,6 +2214,7 @@
         "place": 1,
         "position": 223,
         "mage": 1,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2067,6 +2229,7 @@
         "place": 3,
         "position": 808,
         "mage": 2,
+        "job": 5,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2081,6 +2244,7 @@
         "place": 1,
         "position": 252,
         "mage": 1,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2095,6 +2259,7 @@
         "place": 1,
         "position": 169,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2109,6 +2274,7 @@
         "place": 2,
         "position": 527,
         "mage": 1,
+        "job": 4,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2123,6 +2289,7 @@
         "place": 1,
         "position": 216,
         "mage": 1,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2137,6 +2304,7 @@
         "place": 1,
         "position": 275,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2151,6 +2319,7 @@
         "place": 2,
         "position": 407,
         "mage": 1,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2165,6 +2334,7 @@
         "place": 1,
         "position": 163,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2179,6 +2349,7 @@
         "place": 2,
         "position": 417,
         "mage": 1,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2193,6 +2364,7 @@
         "place": 2,
         "position": 520,
         "mage": 2,
+        "job": 6,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2207,6 +2379,7 @@
         "place": 2,
         "position": 355,
         "mage": 1,
+        "job": 8,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2221,6 +2394,7 @@
         "place": 2,
         "position": 552,
         "mage": 1,
+        "job": 8,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2235,6 +2409,7 @@
         "place": 3,
         "position": 798,
         "mage": 2,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2249,6 +2424,7 @@
         "place": 1,
         "position": 156,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2263,6 +2439,7 @@
         "place": 2,
         "position": 518,
         "mage": 1,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2277,6 +2454,7 @@
         "place": 3,
         "position": 761,
         "mage": 1,
+        "job": 8,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2291,6 +2469,7 @@
         "place": 3,
         "position": 751,
         "mage": 1,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2305,6 +2484,7 @@
         "place": 3,
         "position": 782,
         "mage": 2,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2319,6 +2499,7 @@
         "place": 3,
         "position": 730,
         "mage": 2,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -2333,6 +2514,7 @@
         "place": 0,
         "position": 732,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2347,6 +2529,7 @@
         "place": 0,
         "position": 732,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2361,6 +2544,7 @@
         "place": 3,
         "position": 787,
         "mage": 2,
+        "job": 5,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2375,6 +2559,7 @@
         "place": 3,
         "position": 826,
         "mage": 2,
+        "job": 8,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -2389,6 +2574,7 @@
         "place": 3,
         "position": 714,
         "mage": 2,
+        "job": 8,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2403,6 +2589,7 @@
         "place": 1,
         "position": 143,
         "mage": 2,
+        "job": 7,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2417,6 +2604,7 @@
         "place": 2,
         "position": 397,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2431,6 +2619,7 @@
         "place": 3,
         "position": 762,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2445,6 +2634,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2459,6 +2649,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2473,6 +2664,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2487,6 +2679,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2501,6 +2694,7 @@
         "place": 2,
         "position": 302,
         "mage": 1,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2515,6 +2709,7 @@
         "place": 1,
         "position": 190,
         "mage": 1,
+        "job": 7,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2529,6 +2724,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2543,6 +2739,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2557,6 +2754,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2571,6 +2769,7 @@
         "place": 0,
         "position": 465,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2585,6 +2784,7 @@
         "place": 0,
         "position": 465,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2599,6 +2799,7 @@
         "place": 0,
         "position": 465,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2613,6 +2814,7 @@
         "place": 1,
         "position": 283,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2627,6 +2829,7 @@
         "place": 1,
         "position": 193,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2641,6 +2844,7 @@
         "place": 2,
         "position": 424,
         "mage": 2,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2655,6 +2859,7 @@
         "place": 1,
         "position": 164,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2669,6 +2874,7 @@
         "place": 2,
         "position": 588,
         "mage": 2,
+        "job": 8,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2683,6 +2889,7 @@
         "place": 1,
         "position": 260,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2697,6 +2904,7 @@
         "place": 3,
         "position": 731,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2711,6 +2919,7 @@
         "place": 3,
         "position": 742,
         "mage": 2,
+        "job": 3,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2725,6 +2934,7 @@
         "place": 2,
         "position": 590,
         "mage": 1,
+        "job": 8,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2739,6 +2949,7 @@
         "place": 1,
         "position": 292,
         "mage": 1,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2753,6 +2964,7 @@
         "place": 0,
         "position": 421,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2767,6 +2979,7 @@
         "place": 0,
         "position": 421,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2781,6 +2994,7 @@
         "place": 1,
         "position": 293,
         "mage": 2,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2795,6 +3009,7 @@
         "place": 2,
         "position": 380,
         "mage": 1,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2809,6 +3024,7 @@
         "place": 3,
         "position": 731,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2823,6 +3039,7 @@
         "place": 2,
         "position": 419,
         "mage": 1,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2837,6 +3054,7 @@
         "place": 2,
         "position": 564,
         "mage": 2,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -2851,6 +3069,7 @@
         "place": 1,
         "position": 264,
         "mage": 1,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2865,6 +3084,7 @@
         "place": 1,
         "position": 250,
         "mage": 1,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2879,6 +3099,7 @@
         "place": 2,
         "position": 554,
         "mage": 2,
+        "job": 6,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2893,6 +3114,7 @@
         "place": 3,
         "position": 812,
         "mage": 2,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2907,6 +3129,7 @@
         "place": 1,
         "position": 237,
         "mage": 1,
+        "job": 8,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2921,6 +3144,7 @@
         "place": 2,
         "position": 361,
         "mage": 1,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2935,6 +3159,7 @@
         "place": 3,
         "position": 746,
         "mage": 2,
+        "job": 6,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2949,6 +3174,7 @@
         "place": 3,
         "position": 793,
         "mage": 2,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2963,6 +3189,7 @@
         "place": 1,
         "position": 256,
         "mage": 1,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -2977,6 +3204,7 @@
         "place": 2,
         "position": 350,
         "mage": 1,
+        "job": 8,
         "elemental": 2,
         "hasRarity6": true,
         "hasSpecialBase": true
@@ -2991,6 +3219,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3005,6 +3234,7 @@
         "place": 2,
         "position": 583,
         "mage": 1,
+        "job": 8,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3019,6 +3249,7 @@
         "place": 1,
         "position": 262,
         "mage": 1,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3033,6 +3264,7 @@
         "place": 3,
         "position": 741,
         "mage": 2,
+        "job": 8,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3047,6 +3279,7 @@
         "place": 1,
         "position": 238,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3061,6 +3294,7 @@
         "place": 1,
         "position": 183,
         "mage": 1,
+        "job": 7,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3075,6 +3309,7 @@
         "place": 2,
         "position": 438,
         "mage": 2,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3089,6 +3324,7 @@
         "place": 2,
         "position": 433,
         "mage": 2,
+        "job": 5,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3103,6 +3339,7 @@
         "place": 1,
         "position": 144,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3117,6 +3354,7 @@
         "place": 0,
         "position": 577,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3131,6 +3369,7 @@
         "place": 0,
         "position": 577,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3145,6 +3384,7 @@
         "place": 3,
         "position": 707,
         "mage": 2,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3159,6 +3399,7 @@
         "place": 3,
         "position": 698,
         "mage": 2,
+        "job": 6,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3173,6 +3414,7 @@
         "place": 2,
         "position": 590,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3187,6 +3429,7 @@
         "place": 2,
         "position": 423,
         "mage": 1,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3201,6 +3444,7 @@
         "place": 1,
         "position": 170,
         "mage": 1,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3215,6 +3459,7 @@
         "place": 1,
         "position": 221,
         "mage": 1,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3229,6 +3474,7 @@
         "place": 3,
         "position": 825,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3243,6 +3489,7 @@
         "place": 2,
         "position": 463,
         "mage": 1,
+        "job": 4,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3257,6 +3504,7 @@
         "place": 3,
         "position": 752,
         "mage": 1,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3271,6 +3519,7 @@
         "place": 3,
         "position": 710,
         "mage": 1,
+        "job": 4,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3285,6 +3534,7 @@
         "place": 2,
         "position": 443,
         "mage": 2,
+        "job": 3,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3299,6 +3549,7 @@
         "place": 1,
         "position": 267,
         "mage": 1,
+        "job": 3,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3313,6 +3564,7 @@
         "place": 2,
         "position": 579,
         "mage": 2,
+        "job": 6,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3327,6 +3579,7 @@
         "place": 2,
         "position": 464,
         "mage": 1,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3341,6 +3594,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3355,6 +3609,7 @@
         "place": 2,
         "position": 406,
         "mage": 1,
+        "job": 7,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3369,6 +3624,7 @@
         "place": 2,
         "position": 480,
         "mage": 2,
+        "job": 3,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3383,6 +3639,7 @@
         "place": 2,
         "position": 568,
         "mage": 2,
+        "job": 5,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3397,6 +3654,7 @@
         "place": 2,
         "position": 456,
         "mage": 2,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3411,6 +3669,7 @@
         "place": 2,
         "position": 373,
         "mage": 1,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3425,6 +3684,7 @@
         "place": 3,
         "position": 740,
         "mage": 2,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3439,6 +3699,7 @@
         "place": 3,
         "position": 650,
         "mage": 2,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3453,6 +3714,7 @@
         "place": 1,
         "position": 224,
         "mage": 1,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3467,6 +3729,7 @@
         "place": 1,
         "position": 159,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3481,6 +3744,7 @@
         "place": 3,
         "position": 682,
         "mage": 2,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3495,6 +3759,7 @@
         "place": 1,
         "position": 133,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3509,6 +3774,7 @@
         "place": 1,
         "position": 255,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3523,6 +3789,7 @@
         "place": 3,
         "position": 804,
         "mage": 2,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3537,6 +3804,7 @@
         "place": 3,
         "position": 750,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3551,6 +3819,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3565,6 +3834,7 @@
         "place": 2,
         "position": 304,
         "mage": 1,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3579,6 +3849,7 @@
         "place": 1,
         "position": 157,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3593,6 +3864,7 @@
         "place": 3,
         "position": 693,
         "mage": 2,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3607,6 +3879,7 @@
         "place": 3,
         "position": 706,
         "mage": 2,
+        "job": 4,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3621,6 +3894,7 @@
         "place": 2,
         "position": 372,
         "mage": 2,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3635,6 +3909,7 @@
         "place": 3,
         "position": 723,
         "mage": 1,
+        "job": 4,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3649,6 +3924,7 @@
         "place": 0,
         "position": 580,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3663,6 +3939,7 @@
         "place": 0,
         "position": 580,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3677,6 +3954,7 @@
         "place": 1,
         "position": 191,
         "mage": 1,
+        "job": 8,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3691,6 +3969,7 @@
         "place": 3,
         "position": 801,
         "mage": 2,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3705,6 +3984,7 @@
         "place": 3,
         "position": 739,
         "mage": 2,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3719,6 +3999,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3733,6 +4014,7 @@
         "place": 1,
         "position": 226,
         "mage": 1,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3747,6 +4029,7 @@
         "place": 1,
         "position": 194,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3761,6 +4044,7 @@
         "place": 3,
         "position": 772,
         "mage": 2,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3775,6 +4059,7 @@
         "place": 3,
         "position": 800,
         "mage": 2,
+        "job": 6,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3789,6 +4074,7 @@
         "place": 3,
         "position": 708,
         "mage": 1,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3803,6 +4089,7 @@
         "place": 1,
         "position": 188,
         "mage": 1,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3817,6 +4104,7 @@
         "place": 1,
         "position": 247,
         "mage": 1,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3831,6 +4119,7 @@
         "place": 2,
         "position": 550,
         "mage": 1,
+        "job": 4,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3845,6 +4134,7 @@
         "place": 2,
         "position": 540,
         "mage": 1,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3859,6 +4149,7 @@
         "place": 1,
         "position": 269,
         "mage": 1,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3873,6 +4164,7 @@
         "place": 1,
         "position": 294,
         "mage": 1,
+        "job": 3,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3887,6 +4179,7 @@
         "place": 1,
         "position": 150,
         "mage": 1,
+        "job": 7,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3901,6 +4194,7 @@
         "place": 2,
         "position": 535,
         "mage": 1,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3915,6 +4209,7 @@
         "place": 2,
         "position": 371,
         "mage": 1,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -3929,6 +4224,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3943,6 +4239,7 @@
         "place": 2,
         "position": 563,
         "mage": 2,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3957,6 +4254,7 @@
         "place": 2,
         "position": 558,
         "mage": 2,
+        "job": 4,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3971,6 +4269,7 @@
         "place": 2,
         "position": 440,
         "mage": 2,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3985,6 +4284,7 @@
         "place": 3,
         "position": 702,
         "mage": 2,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -3999,6 +4299,7 @@
         "place": 1,
         "position": 165,
         "mage": 1,
+        "job": 7,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4013,6 +4314,7 @@
         "place": 3,
         "position": 753,
         "mage": 2,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4027,6 +4329,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4041,6 +4344,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4055,6 +4359,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4069,6 +4374,7 @@
         "place": 2,
         "position": 399,
         "mage": 1,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4083,6 +4389,7 @@
         "place": 3,
         "position": 743,
         "mage": 2,
+        "job": 5,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4097,6 +4404,7 @@
         "place": 3,
         "position": 709,
         "mage": 2,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4111,6 +4419,7 @@
         "place": 3,
         "position": 725,
         "mage": 2,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4125,6 +4434,7 @@
         "place": 3,
         "position": 775,
         "mage": 2,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4139,6 +4449,7 @@
         "place": 1,
         "position": 146,
         "mage": 1,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4153,6 +4464,7 @@
         "place": 3,
         "position": 721,
         "mage": 2,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4167,6 +4479,7 @@
         "place": 3,
         "position": 754,
         "mage": 2,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4181,6 +4494,7 @@
         "place": 2,
         "position": 501,
         "mage": 1,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4195,6 +4509,7 @@
         "place": 3,
         "position": 636,
         "mage": 2,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4209,6 +4524,7 @@
         "place": 3,
         "position": 750,
         "mage": 2,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4223,6 +4539,7 @@
         "place": 3,
         "position": 748,
         "mage": 2,
+        "job": 4,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4237,6 +4554,7 @@
         "place": 1,
         "position": 234,
         "mage": 1,
+        "job": 5,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4251,6 +4569,7 @@
         "place": 1,
         "position": 154,
         "mage": 1,
+        "job": 7,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4265,6 +4584,7 @@
         "place": 1,
         "position": 296,
         "mage": 1,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4279,6 +4599,7 @@
         "place": 3,
         "position": 718,
         "mage": 2,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4293,6 +4614,7 @@
         "place": 2,
         "position": 445,
         "mage": 1,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4307,6 +4629,7 @@
         "place": 3,
         "position": 717,
         "mage": 2,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4321,6 +4644,7 @@
         "place": 3,
         "position": 759,
         "mage": 2,
+        "job": 5,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4335,6 +4659,7 @@
         "place": 1,
         "position": 228,
         "mage": 1,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4349,6 +4674,7 @@
         "place": 3,
         "position": 746,
         "mage": 2,
+        "job": 6,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4363,6 +4689,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4377,6 +4704,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4391,6 +4719,7 @@
         "place": 3,
         "position": 778,
         "mage": 2,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4405,6 +4734,7 @@
         "place": 3,
         "position": 773,
         "mage": 2,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4419,6 +4749,7 @@
         "place": 3,
         "position": 719,
         "mage": 2,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4433,6 +4764,7 @@
         "place": 2,
         "position": 526,
         "mage": 1,
+        "job": 4,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4447,6 +4779,7 @@
         "place": 2,
         "position": 490,
         "mage": 1,
+        "job": 6,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4461,6 +4794,7 @@
         "place": 2,
         "position": 485,
         "mage": 1,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4475,6 +4809,7 @@
         "place": 1,
         "position": 196,
         "mage": 1,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4489,6 +4824,7 @@
         "place": 3,
         "position": 785,
         "mage": 2,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4503,6 +4839,7 @@
         "place": 1,
         "position": 143,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4517,6 +4854,7 @@
         "place": 2,
         "position": 548,
         "mage": 2,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4531,6 +4869,7 @@
         "place": 2,
         "position": 413,
         "mage": 1,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4545,6 +4884,7 @@
         "place": 2,
         "position": 553,
         "mage": 2,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4559,6 +4899,7 @@
         "place": 1,
         "position": 213,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4573,6 +4914,7 @@
         "place": 1,
         "position": 198,
         "mage": 1,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4587,6 +4929,7 @@
         "place": 1,
         "position": 291,
         "mage": 1,
+        "job": 5,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4601,6 +4944,7 @@
         "place": 3,
         "position": 830,
         "mage": 2,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4615,6 +4959,7 @@
         "place": 1,
         "position": 219,
         "mage": 1,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4629,6 +4974,7 @@
         "place": 3,
         "position": 732,
         "mage": 1,
+        "job": 5,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4643,6 +4989,7 @@
         "place": 2,
         "position": 432,
         "mage": 1,
+        "job": 3,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4657,6 +5004,7 @@
         "place": 1,
         "position": 198,
         "mage": 1,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4671,6 +5019,7 @@
         "place": 3,
         "position": 655,
         "mage": 2,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4685,6 +5034,7 @@
         "place": 2,
         "position": 382,
         "mage": 2,
+        "job": 7,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4699,6 +5049,7 @@
         "place": 1,
         "position": 151,
         "mage": 1,
+        "job": 7,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4713,6 +5064,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4727,6 +5079,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4741,6 +5094,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4755,6 +5109,7 @@
         "place": 2,
         "position": 409,
         "mage": 1,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4769,6 +5124,7 @@
         "place": 2,
         "position": 566,
         "mage": 2,
+        "job": 8,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4783,6 +5139,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4797,6 +5154,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4811,6 +5169,7 @@
         "place": 3,
         "position": 688,
         "mage": 2,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4825,6 +5184,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4839,6 +5199,7 @@
         "place": 3,
         "position": 733,
         "mage": 2,
+        "job": 3,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4853,6 +5214,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4867,6 +5229,7 @@
         "place": 3,
         "position": 684,
         "mage": 2,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4881,6 +5244,7 @@
         "place": 1,
         "position": 154,
         "mage": 1,
+        "job": 7,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4895,6 +5259,7 @@
         "place": 3,
         "position": 729,
         "mage": 2,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4909,6 +5274,7 @@
         "place": 2,
         "position": 502,
         "mage": 1,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4923,6 +5289,7 @@
         "place": 1,
         "position": 142,
         "mage": 1,
+        "job": 7,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4937,6 +5304,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4951,6 +5319,7 @@
         "place": 2,
         "position": 539,
         "mage": 1,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4965,6 +5334,7 @@
         "place": 2,
         "position": 571,
         "mage": 1,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -4979,6 +5349,7 @@
         "place": 2,
         "position": 429,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -4993,6 +5364,7 @@
         "place": 3,
         "position": 816,
         "mage": 2,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5007,6 +5379,7 @@
         "place": 3,
         "position": 770,
         "mage": 2,
+        "job": 4,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5021,6 +5394,7 @@
         "place": 2,
         "position": 486,
         "mage": 2,
+        "job": 6,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5035,6 +5409,7 @@
         "place": 3,
         "position": 700,
         "mage": 1,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5049,6 +5424,7 @@
         "place": 2,
         "position": 322,
         "mage": 1,
+        "job": 4,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5063,6 +5439,7 @@
         "place": 2,
         "position": 453,
         "mage": 2,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5077,6 +5454,7 @@
         "place": 1,
         "position": 150,
         "mage": 2,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5091,6 +5469,7 @@
         "place": 2,
         "position": 500,
         "mage": 2,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5105,6 +5484,7 @@
         "place": 2,
         "position": 386,
         "mage": 1,
+        "job": 1,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5119,6 +5499,7 @@
         "place": 3,
         "position": 757,
         "mage": 2,
+        "job": 3,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5133,6 +5514,7 @@
         "place": 3,
         "position": 730,
         "mage": 2,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5147,6 +5529,7 @@
         "place": 2,
         "position": 376,
         "mage": 1,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5161,6 +5544,7 @@
         "place": 2,
         "position": 582,
         "mage": 2,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5175,6 +5559,7 @@
         "place": 3,
         "position": 744,
         "mage": 2,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5189,6 +5574,7 @@
         "place": 3,
         "position": 780,
         "mage": 1,
+        "job": 8,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5203,6 +5589,7 @@
         "place": 2,
         "position": 396,
         "mage": 1,
+        "job": 5,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5217,6 +5604,7 @@
         "place": 2,
         "position": 400,
         "mage": 1,
+        "job": 1,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5231,6 +5619,7 @@
         "place": 2,
         "position": 431,
         "mage": 1,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5245,6 +5634,7 @@
         "place": 2,
         "position": 512,
         "mage": 2,
+        "job": 2,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5259,6 +5649,7 @@
         "place": 3,
         "position": 780,
         "mage": 2,
+        "job": 3,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5273,6 +5664,7 @@
         "place": 2,
         "position": 368,
         "mage": 1,
+        "job": 4,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5287,6 +5679,7 @@
         "place": 1,
         "position": 261,
         "mage": 1,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5301,6 +5694,7 @@
         "place": 3,
         "position": 737,
         "mage": 2,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5315,6 +5709,7 @@
         "place": 2,
         "position": 398,
         "mage": 1,
+        "job": 2,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5329,6 +5724,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5343,6 +5739,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5357,6 +5754,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5371,9 +5769,70 @@
         "place": 2,
         "position": 420,
         "mage": 2,
+        "job": 7,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
+    },
+    "142001": {
+        "chinese_name": "彩羽（圣诞节）",
+        "name": "イロハ（クリスマス）",
+        "real_name": "いろは",
+        "exclusive": 1,
+        "type": 0,
+        "ex_type": 5,
+        "place": 1,
+        "position": 289,
+        "mage": 1,
+        "job": 3,
+        "elemental": 3,
+        "hasRarity6": false,
+        "hasSpecialBase": true
+    },
+    "142101": {
+        "chinese_name": "美美（圣诞节）",
+        "name": "ミミ（クリスマス）",
+        "real_name": "みみ",
+        "exclusive": 0,
+        "type": 5,
+        "ex_type": 5,
+        "place": 2,
+        "position": 493,
+        "mage": 1,
+        "job": 2,
+        "elemental": 4,
+        "hasRarity6": false,
+        "hasSpecialBase": false
+    },
+    "142401": {
+        "chinese_name": "欧洛丝",
+        "name": "エウロス",
+        "real_name": "えうろす",
+        "exclusive": 1,
+        "type": 0,
+        "ex_type": 0,
+        "place": 3,
+        "position": 798,
+        "mage": 2,
+        "job": 3,
+        "elemental": 3,
+        "hasRarity6": false,
+        "hasSpecialBase": true
+    },
+    "142501": {
+        "chinese_name": "银莲（新年）",
+        "name": "アネモネ（ニューイヤー）",
+        "real_name": "あねもね",
+        "exclusive": 0,
+        "type": 21,
+        "ex_type": 21,
+        "place": 0,
+        "position": 0,
+        "mage": 0,
+        "job": 0,
+        "elemental": 0,
+        "hasRarity6": false,
+        "hasSpecialBase": false
     },
     "143001": {
         "chinese_name": "露易斯玛丽",
@@ -5385,6 +5844,37 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
+        "elemental": 0,
+        "hasRarity6": false,
+        "hasSpecialBase": false
+    },
+    "144301": {
+        "chinese_name": "欧洛丝",
+        "name": "エウロス",
+        "real_name": "えうろす",
+        "exclusive": 0,
+        "type": 1,
+        "ex_type": 1,
+        "place": 0,
+        "position": 0,
+        "mage": 0,
+        "job": 0,
+        "elemental": 0,
+        "hasRarity6": false,
+        "hasSpecialBase": false
+    },
+    "144401": {
+        "chinese_name": "菈比莉斯塔（新年）",
+        "name": "ラビリスタ（ニューイヤー）",
+        "real_name": "らびりすた",
+        "exclusive": 0,
+        "type": 2,
+        "ex_type": 2,
+        "place": 0,
+        "position": 0,
+        "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5399,6 +5889,7 @@
         "place": 1,
         "position": 245,
         "mage": 1,
+        "job": 5,
         "elemental": 4,
         "hasRarity6": true,
         "hasSpecialBase": false
@@ -5413,6 +5904,7 @@
         "place": 1,
         "position": 199,
         "mage": 1,
+        "job": 4,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5427,6 +5919,7 @@
         "place": 3,
         "position": 767,
         "mage": 2,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5441,6 +5934,7 @@
         "place": 2,
         "position": 377,
         "mage": 1,
+        "job": 1,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5455,6 +5949,7 @@
         "place": 1,
         "position": 155,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5469,6 +5964,7 @@
         "place": 2,
         "position": 555,
         "mage": 1,
+        "job": 6,
         "elemental": 3,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5483,6 +5979,7 @@
         "place": 3,
         "position": 747,
         "mage": 2,
+        "job": 2,
         "elemental": 5,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5497,6 +5994,7 @@
         "place": 3,
         "position": 732,
         "mage": 1,
+        "job": 1,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5511,6 +6009,7 @@
         "place": 2,
         "position": 465,
         "mage": 1,
+        "job": 2,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5525,6 +6024,7 @@
         "place": 2,
         "position": 421,
         "mage": 1,
+        "job": 3,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5539,6 +6039,7 @@
         "place": 2,
         "position": 577,
         "mage": 2,
+        "job": 1,
         "elemental": 1,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5553,6 +6054,7 @@
         "place": 2,
         "position": 551,
         "mage": 1,
+        "job": 7,
         "elemental": 4,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5567,6 +6069,7 @@
         "place": 2,
         "position": 368,
         "mage": 1,
+        "job": 2,
         "elemental": 2,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5581,6 +6084,7 @@
         "place": 0,
         "position": 0,
         "mage": 1,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5595,6 +6099,7 @@
         "place": 0,
         "position": 0,
         "mage": 1,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5609,6 +6114,7 @@
         "place": 0,
         "position": 850,
         "mage": 1,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5623,6 +6129,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5637,6 +6144,7 @@
         "place": 0,
         "position": 1600,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5651,6 +6159,7 @@
         "place": 0,
         "position": 1600,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5665,6 +6174,7 @@
         "place": 0,
         "position": 1600,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": true
@@ -5679,6 +6189,7 @@
         "place": 0,
         "position": 855,
         "mage": 1,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5693,6 +6204,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5707,6 +6219,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
@@ -5721,6 +6234,7 @@
         "place": 0,
         "position": 0,
         "mage": 0,
+        "job": 0,
         "elemental": 0,
         "hasRarity6": false,
         "hasSpecialBase": false
